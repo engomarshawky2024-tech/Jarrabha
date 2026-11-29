@@ -678,3 +678,1041 @@ img {
         cursor: pointer;
     }
 }
+/* Mobile Footer Fix */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .subscribe-box {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .subscribe-box input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .subscribe-box button {
+        width: 100%;
+    }
+}
+/* Mobile Navbar Fix */
+
+@media (max-width: 768px) {
+
+    .glass-nav {
+        position: fixed;
+        top: 10px;
+        left: 12px;
+        right: 12px;
+        width: calc(100% - 24px) !important;
+        height: auto;
+        padding: 0 !important;
+        background: transparent !important;
+    }
+
+    .nav-container {
+        position: relative;
+        width: 100%;
+        padding: 12px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .nav-brand {
+        font-size: 1.5rem;
+        text-decoration: none;
+    }
+
+    .menu-btn {
+        display: block;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        top: calc(100% + 10px);
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-height: calc(100dvh - 90px);
+        overflow-y: auto;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+/* Disable Mouse Glow on Mobile */
+
+@media (max-width: 768px) {
+
+    .mouse-glow {
+        display: none;
+    }
+}
+/* Mobile Background Glow Fix */
+
+@media (max-width: 768px) {
+
+    .hero-section.reveal::before {
+        width: 100%;
+        animation: none;
+        transform: translateX(-50%);
+    }
+}
+/* Mobile AI Assistant Fix */
+
+@media (max-width: 768px) {
+
+    #aiAssistantPanel {
+        left: 12px;
+        right: 12px;
+        width: calc(100% - 24px);
+        bottom: 90px;
+        max-height: calc(100dvh - 170px);
+    }
+
+    .ai-header {
+        padding: 1rem;
+    }
+
+    .ai-messages {
+        padding: 1rem;
+        min-height: 0;
+    }
+
+    #aiInput {
+        min-width: 0;
+        padding: 12px;
+    }
+}
+/* Mobile Registration Fix */
+
+@media (max-width: 768px) {
+
+    .glass-panel:has(> #registerForm) {
+        padding: 1.25rem !important;
+        min-width: 0;
+    }
+
+    #registerForm > .form-group > div {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+    }
+
+    #registerForm .role-card {
+        min-width: 0;
+        padding: 12px 4px;
+    }
+
+    #registerForm .role-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    #registerForm .role-card span {
+        font-size: 0.65rem;
+        letter-spacing: 0;
+    }
+
+    #registerForm > div:nth-child(2),
+    #registerForm .sector-fields > div[style*="grid-template-columns"] {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 15px !important;
+    }
+
+    #registerForm .form-group {
+        min-width: 0;
+    }
+
+    #registerForm .form-control {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    #registerForm button[type="submit"] {
+        font-size: 1rem !important;
+        padding: 1rem !important;
+    }
+}
+/* Mobile Company Alert Fix */
+
+@media (max-width: 768px) {
+
+    #company-fields .alert {
+        display: block;
+        padding: 1rem;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+}
+/* Mobile Leaderboard Fix */
+
+@media (max-width: 768px) {
+
+    .leaderboard-table {
+        padding: 8px !important;
+    }
+
+    .leaderboard-table th {
+        padding: 12px 6px !important;
+        font-size: 0.65rem !important;
+        letter-spacing: 0.5px;
+    }
+
+    .leaderboard-table th:first-child {
+        width: auto !important;
+    }
+
+    .leaderboard-table td {
+        padding: 12px 8px !important;
+    }
+
+    .leaderboard-table td[colspan="4"] {
+        padding: 40px 15px !important;
+    }
+
+    .leaderboard-row .d-flex {
+        gap: 8px;
+    }
+}
+/* Extra Small Mobile Fix */
+
+@media (max-width: 360px) {
+
+    .hero-section h1 {
+        font-size: 2.2rem !important;
+    }
+
+    .hero-section p {
+        font-size: 1rem !important;
+    }
+
+    #aiAssistantBubble {
+        width: 48px !important;
+        height: 48px !important;
+        right: 12px !important;
+        bottom: 16px !important;
+    }
+}
+/* Mobile Student Dashboard Fix */
+
+@media (max-width: 768px) {
+
+    .student-dashboard > .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .student-dashboard > .d-flex > .d-flex:last-child {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .student-dashboard > .d-flex > .d-flex:last-child .btn {
+        flex: 1 1 140px;
+        padding: 12px;
+    }
+
+    .student-dashboard .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100%;
+    }
+
+    .student-dashboard .dashboard-grid > * {
+        min-width: 0;
+    }
+
+    .student-dashboard .stat-card {
+        padding: 1.25rem !important;
+    }
+
+    .student-dashboard .glass-panel.text-center {
+        padding: 2rem 1rem !important;
+    }
+
+    .student-dashboard .flex-wrap {
+        flex-wrap: wrap;
+    }
+
+    .student-dashboard .glass-panel.justify-between {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .student-dashboard .glass-panel .d-flex.gap-3 {
+        flex-wrap: wrap;
+    }
+}
+/* Mobile Mission Board Fix */
+
+@media (max-width: 768px) {
+
+    .mission-board > .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .mission-board > .d-flex > .d-flex {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .mission-board select {
+        width: 100% !important;
+        min-width: 0;
+    }
+
+    .mission-board > .d-flex .btn {
+        width: 100%;
+    }
+
+    .mission-board .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+    }
+
+    .mission-board .dashboard-grid > * {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .mission-board .glass-panel.text-center {
+        padding: 2rem 1rem !important;
+    }
+}
+/* Mobile Chat Inbox Fix */
+
+@media (max-width: 768px) {
+
+    .inbox-card {
+        grid-template-columns: minmax(0, 1fr) !important;
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    .inbox-sidebar {
+        min-width: 0;
+        border-right: none !important;
+        border-bottom: 1px solid var(--glass-border);
+    }
+
+    .thread-list {
+        max-height: 30dvh;
+    }
+
+    .chat-area {
+        min-width: 0;
+        height: clamp(300px, 65dvh, 520px);
+    }
+
+    .chat-area:has(.empty-chat-state) {
+        height: auto;
+        min-height: 220px;
+    }
+
+    .empty-chat-state {
+        text-align: center;
+        padding: 24px 16px;
+    }
+
+    .chat-header {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    #chatContainer {
+        padding: 1rem !important;
+        min-height: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .chat-input-area {
+        padding: 12px;
+    }
+
+    #chatForm {
+        gap: 8px;
+    }
+
+    #chatForm > div {
+        min-width: 0;
+    }
+
+    #messageInput {
+        min-width: 0;
+        padding: 10px !important;
+    }
+}
+/* Mobile Admin Dashboard Fix */
+
+@media (max-width: 768px) {
+
+    .admin-dashboard > .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .admin-dashboard > .d-flex > .d-flex:last-child {
+        width: 100%;
+    }
+
+    .admin-dashboard > .d-flex .btn {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .admin-dashboard .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px;
+    }
+
+    .admin-dashboard .dashboard-grid > * {
+        min-width: 0;
+    }
+
+    .admin-dashboard .glass-panel {
+        padding: 1.5rem !important;
+    }
+
+    .admin-dashboard a.glass-panel {
+        color: var(--text-main);
+        text-decoration: none;
+    }
+}
+/* Mobile Talent Control Fix */
+
+@media (max-width: 768px) {
+
+    .talent-control > .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .talent-control > .d-flex > .btn {
+        width: 100%;
+    }
+
+    .talent-control table {
+        display: block;
+        width: 100%;
+        min-width: 0 !important;
+    }
+
+    .talent-control thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+
+    .talent-control tbody,
+    .talent-control tbody tr,
+    .talent-control tbody td {
+        display: block;
+        width: 100%;
+    }
+
+    .talent-control tbody tr {
+        padding: 15px;
+    }
+
+    .talent-control tbody td {
+        padding: 10px 0 !important;
+        text-align: left !important;
+        overflow-wrap: anywhere;
+    }
+
+    .talent-control td:nth-child(2) > div {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .talent-control td:nth-child(3)::before {
+        content: "Onboarding Date";
+        display: block;
+        color: var(--text-muted);
+        font-size: 0.75rem;
+        margin-bottom: 5px;
+    }
+
+    .talent-control td:last-child > .d-flex {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .talent-control td:first-child .d-flex > div:first-child {
+        flex-shrink: 0;
+    }
+}
+/* Mobile Company Dashboard Fix */
+
+@media (max-width: 768px) {
+
+    .company-dashboard > .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .company-dashboard > .d-flex > .d-flex:last-child {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .company-dashboard > .d-flex .btn {
+        flex: 1 1 140px;
+        padding: 12px;
+    }
+
+    .company-dashboard .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px;
+    }
+
+    .company-dashboard .dashboard-grid > * {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .company-dashboard .stat-card {
+        padding: 1.25rem !important;
+    }
+
+    .company-dashboard .glass-panel.text-center {
+        padding: 2.5rem 1rem !important;
+    }
+
+    .company-dashboard .glass-panel .justify-between {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+/* Mobile Task Workspace Fix */
+
+@media (max-width: 768px) {
+
+    .task-workspace > .d-flex {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .task-workspace > .grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) !important;
+        height: auto !important;
+        min-height: 0 !important;
+        gap: 20px !important;
+    }
+
+    .task-workspace .grid > .glass-panel {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .task-workspace .grid > .glass-panel:first-child {
+        height: clamp(360px, 65dvh, 600px) !important;
+    }
+
+    .task-workspace .grid > .glass-panel:last-child {
+        padding: 1.25rem !important;
+    }
+
+    .task-workspace #chatForm {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .task-workspace #messageInput {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+    }
+
+    .task-workspace .breadcrumb {
+        list-style: none;
+    }
+body:has(.task-workspace) #aiAssistantBubble {
+    position: fixed !important;
+    top: 20px !important;
+    left: 70px !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: 40px !important;
+    height: 40px !important;
+    z-index: 10000 !important;
+    margin: 0;
+}   
+}
+/* Mobile Talent Review Fix */
+
+@media (max-width: 768px) {
+
+    .talent-review > .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .talent-review > .d-flex > .btn {
+        width: 100%;
+    }
+
+    .talent-review .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+    }
+
+    .talent-review .dashboard-grid > * {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .talent-review .glass-panel {
+        padding: 1rem !important;
+    }
+
+    .talent-review .glass-panel > .d-flex {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .talent-review .glass-panel .btn {
+        min-width: 0;
+        padding: 12px;
+    }
+
+    .talent-review form > .d-flex {
+        flex-wrap: wrap;
+    }
+
+    .talent-review form > .d-flex > .btn {
+        flex: 1 1 140px !important;
+    }
+}
+/* Mobile Leaderboard Cards */
+@media (max-width: 768px) {
+
+    .leaderboard-table {
+        display: block;
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 12px !important;
+        box-sizing: border-box;
+    }
+
+    .leaderboard-table thead {
+        display: none;
+    }
+
+    .leaderboard-table tbody {
+        display: block;
+        width: 100%;
+    }
+
+    .leaderboard-table .leaderboard-row {
+        display: grid;
+        grid-template-columns: 44px minmax(0, 1fr);
+        gap: 12px;
+        padding: 16px;
+        margin-bottom: 10px;
+        background: rgba(255,255,255,0.02);
+        border: 1px solid var(--glass-border);
+        border-radius: 14px;
+    }
+
+    .leaderboard-table .leaderboard-row td {
+        padding: 0 !important;
+        min-width: 0;
+    }
+
+    .leaderboard-table .leaderboard-row td:nth-child(2) .d-flex {
+        gap: 12px !important;
+    }
+
+    .leaderboard-table .leaderboard-row td:nth-child(2) .d-flex > div:first-child {
+        flex-shrink: 0;
+    }
+
+    .leaderboard-table .leaderboard-row td:nth-child(2) {
+        overflow-wrap: anywhere;
+    }
+
+    .leaderboard-table .leaderboard-row td:nth-child(3),
+    .leaderboard-table .leaderboard-row td:nth-child(4) {
+        grid-column: 1 / -1;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 10px !important;
+        border-top: 1px solid var(--glass-border);
+    }
+
+    .leaderboard-table .leaderboard-row td:nth-child(3)::before {
+        content: "Reliability Index";
+        font-size: 0.8rem;
+        color: var(--text-muted);
+    }
+
+    .leaderboard-table .leaderboard-row td:nth-child(4)::before {
+        content: "Status";
+        font-size: 0.8rem;
+        color: var(--text-muted);
+    }
+
+    .leaderboard-table .leaderboard-row:hover {
+        transform: none;
+    }
+
+    .leaderboard-table td[colspan="4"] {
+        display: block;
+        padding: 2rem 1rem !important;
+    }
+}
+/* Mobile Learning Control Center */
+@media (max-width: 768px) {
+
+    .courses-admin-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .courses-admin-header > .d-flex {
+        min-width: 0;
+    }
+
+    .courses-admin-header > .d-flex > div:first-child {
+        flex-shrink: 0;
+    }
+
+    .courses-admin-header > .btn {
+        width: 100%;
+    }
+
+    .courses-admin-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+    }
+
+    .courses-admin-grid > .glass-panel {
+        min-width: 0;
+    }
+
+    .courses-admin-grid .form-control {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .courses-admin-grid input[type="checkbox"] {
+        flex-shrink: 0;
+    }
+
+    .courses-admin-grid table {
+        display: block;
+        width: 100%;
+    }
+
+    .courses-admin-grid thead {
+        display: none;
+    }
+
+    .courses-admin-grid tbody {
+        display: block;
+        width: 100%;
+    }
+
+    .courses-admin-grid tbody tr {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .courses-admin-grid tbody td {
+        padding: 0 !important;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .courses-admin-grid tbody td:first-child {
+        width: 100%;
+    }
+
+    .courses-admin-grid tbody td:last-child {
+        margin-left: auto;
+    }
+
+    .courses-admin-grid td[colspan="3"] {
+        width: 100%;
+        text-align: center;
+        padding: 20px 10px !important;
+    }
+}
+/* Mobile Course Cockpit */
+@media (max-width: 768px) {
+
+    .course-cockpit {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .course-cockpit > .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .course-cockpit .breadcrumb {
+        list-style: none;
+        padding: 0 !important;
+        margin: 0;
+    }
+
+    .course-cockpit > .d-flex > .btn {
+        width: 100%;
+    }
+
+    .course-cockpit .video-theater {
+        padding-bottom: 56.25% !important;
+        width: 100%;
+    }
+
+    .course-cockpit .video-theater + .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 16px !important;
+    }
+
+    .course-cockpit .video-theater + .d-flex > .d-flex:first-child {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .course-cockpit .video-theater + .d-flex > .d-flex:last-child {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .course-cockpit .video-theater + .d-flex .btn {
+        width: 100%;
+    }
+
+    .course-cockpit .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+    }
+
+    .course-cockpit .dashboard-grid > div {
+        min-width: 0;
+    }
+
+    .course-cockpit .dashboard-grid .glass-panel {
+        padding: 20px !important;
+        min-width: 0;
+    }
+
+    .course-cockpit .form-control {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .course-cockpit form .btn {
+        width: 100%;
+    }
+
+    .course-cockpit .comment-item {
+        padding: 15px !important;
+    }
+
+    .course-cockpit .comment-item > .d-flex {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .course-cockpit .dashboard-grid .justify-between {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}
+/* Mobile Global Chat Monitoring */
+@media (max-width: 768px) {
+
+    .global-chat-monitor {
+        padding: 16px !important;
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .global-chat-monitor > .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .global-chat-monitor > .d-flex > .btn {
+        width: 100%;
+    }
+
+    .global-chat-monitor .chat-monitor-container,
+    .global-chat-monitor .table-responsive {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .global-chat-monitor table,
+    .global-chat-monitor tbody {
+        display: block;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .global-chat-monitor thead {
+        display: none;
+    }
+
+    .global-chat-monitor tbody tr {
+        display: block;
+        padding: 16px !important;
+        margin-bottom: 16px;
+        border: 1px solid var(--glass-border);
+        border-radius: 14px !important;
+    }
+
+    .global-chat-monitor tbody td {
+        display: block;
+        width: 100% !important;
+        padding: 12px 0 !important;
+        text-align: left !important;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
+        border-bottom: 1px solid var(--glass-border);
+    }
+
+    .global-chat-monitor tbody td:last-child {
+        border-bottom: none;
+    }
+
+    .global-chat-monitor tbody td::before {
+        display: block;
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: var(--text-muted);
+        margin-bottom: 8px;
+    }
+
+    .global-chat-monitor td:nth-child(1)::before {
+        content: "Session / Task";
+    }
+
+    .global-chat-monitor td:nth-child(2)::before {
+        content: "Sender";
+    }
+
+    .global-chat-monitor td:nth-child(3)::before {
+        content: "Receiver";
+    }
+
+    .global-chat-monitor td:nth-child(4)::before {
+        content: "Message Content";
+    }
+
+    .global-chat-monitor td:nth-child(5)::before {
+        content: "Time";
+    }
+
+    .global-chat-monitor .table tr:hover {
+        transform: none;
+    }
+}
+/* Mobile AI Intelligence Configuration */
+@media (max-width: 768px) {
+
+    .ai-config-page {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .ai-config-page > .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .ai-config-page > .d-flex > .d-flex {
+        min-width: 0;
+    }
+
+    .ai-config-page > .d-flex > .d-flex > div:first-child {
+        flex-shrink: 0;
+    }
+
+    .ai-config-page > .d-flex > .btn {
+        width: 100%;
+    }
+
+    .ai-config-page .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+    }
+
+    .ai-config-page .glass-panel {
+        min-width: 0;
+        padding: 20px !important;
+    }
+
+    .ai-config-page .form-control {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .ai-config-page textarea {
+        min-height: 220px;
+        resize: vertical;
+    }
+
+    .ai-config-page form .btn {
+        width: 100%;
+    }
+
+    .ai-config-page .form-label i {
+        flex-shrink: 0;
+    }
+
+    .ai-config-page .glass-panel .d-flex > div {
+        min-width: 0;
+    }
+}
