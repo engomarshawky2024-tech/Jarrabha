@@ -400,6 +400,7 @@ h1, h2, h3, h4, h5, h6 {
     position: sticky;
     top: 20px;
     z-index: 1000;
+    background: transparent;
 }
 
 /* CONTAINER */
@@ -412,15 +413,15 @@ h1, h2, h3, h4, h5, h6 {
     align-items: center;
     justify-content: space-between;
 
-    background: rgba(10, 10, 20, 0.7);
+    background: rgba(12, 42, 54, 0.88);
     backdrop-filter: blur(18px);
 
     border-radius: 18px;
-    border: 1px solid rgba(255,255,255,0.06);
+    border: 1px solid rgba(96, 165, 250, 0.15);
 
-    box-shadow: 
-        0 10px 40px rgba(0,0,0,0.4),
-        0 0 30px rgba(23, 100, 176,0.08);
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.25),
+        0 0 30px rgba(47, 200, 120, 0.08);
 }
 
 /* LINKS */
@@ -1757,3 +1758,38 @@ body:has(.task-workspace) #aiAssistantBubble {
 #aiAssistantPanel #aiInput:focus {
     border-color: var(--accent);
 }
+/* Soft Jarrabha Background */
+body {
+    background-color: #132D43;
+    background-image: linear-gradient(
+        135deg,
+        #132D43 0%,
+        #163E40 55%,
+        #102A35 100%
+    );
+}
+/* Transparent Navbar Background */
+nav.glass-nav {
+    background: transparent !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+}
+/* Admin Module Card Colors */
+
+.admin-dashboard a.glass-panel,
+.admin-dashboard a.glass-panel:visited {
+    color: var(--primary-light);
+    text-decoration: none;
+}
+
+.admin-dashboard a.glass-panel p {
+    color: var(--text-muted);
+}
+
+.admin-dashboard a.glass-panel:hover {
+    border-color: var(--accent);
+    text-decoration: none;
+}
+
+
+
