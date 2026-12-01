@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 
 {% block content %}
-<div class="animate-fade-in-up">
+<div class="animate-fade-in-up task-workspace ">
     <!-- Breadcrumbs / Top Nav -->
     <div class="d-flex justify-between align-center mb-5">
         <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
@@ -42,7 +42,7 @@
                 </div>
 
                 <form id="chatForm" onsubmit="return sendMessage(event);" class="d-flex gap-3 align-center">
-                    <label for="fileInput" class="btn btn-outline" style="width: 46px; height: 46px; padding: 0; display: flex; align-items: center; justify-content: center; border-radius: 12px; cursor: pointer; flex-shrink: 0;">
+                    <label for="realFileInput" class="btn btn-outline" style="width: 46px; height: 46px; padding: 0; display: flex; align-items: center; justify-content: center; border-radius: 12px; cursor: pointer; flex-shrink: 0;">
                         <i class="fas fa-paperclip"></i>
                     </label>
                     <input type="file" id="realFileInput" style="display:none;" onchange="showFilePreview()">

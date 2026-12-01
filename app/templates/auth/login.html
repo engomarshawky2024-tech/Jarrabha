@@ -3,7 +3,7 @@
 {% block content %}
 <div style="display: flex; justify-content: center; width: 100%; margin-top: 2rem;">
     <div class="glass-panel" style="max-width: 480px; width: 100%;">
-        <h2 class="text-center mb-4" style="background: linear-gradient(135deg, var(--primary), var(--secondary)); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+        <h2 class="text-center mb-4" style="background: linear-gradient(135deg, var(--primary-light), var(--accent)); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
             Welcome Back
         </h2>
         
@@ -49,7 +49,7 @@
         </form>
         
         <p class="text-center mt-4" style="font-size: 0.9rem; color: var(--text-muted);">
-            Don't have an account? <a href="{{ url_for('auth.register') }}" style="color: var(--primary); text-decoration: none;">Sign up</a>
+            Don't have an account? <a href="{{ url_for('auth.register') }}" style="color: var(--primary-light); text-decoration: none;">Sign up</a>
         </p>
     </div>
 </div>
@@ -73,11 +73,11 @@
 .role-card i {
     font-size: 1.25rem;
     margin-bottom: 0.5rem;
-    color: var(--primary);
+    color: var(--primary-light);
 }
 
 .role-card.admin-label i {
-    color: var(--secondary);
+    color: var(--accent);
 }
 
 .role-card input[type="radio"] {
@@ -86,15 +86,15 @@
 }
 
 .role-card:has(input[type="radio"]:checked) {
-    border-color: var(--primary);
-    background: rgba(99, 102, 241, 0.1);
-    box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+    border-color: var(--primary-light);
+    background: rgba(23, 100, 176, 0.1);
+    box-shadow: 0 0 15px rgba(23, 100, 176, 0.3);
 }
 
 .role-card.admin-label:has(input[type="radio"]:checked) {
-    border-color: var(--secondary);
-    background: rgba(168, 85, 247, 0.1);
-    box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
+    border-color: var(--accent);
+    background: rgba(8, 127, 91, 0.1);
+    box-shadow: 0 0 15px rgba(8, 127, 91, 0.3);
 }
 
 .role-card:hover {

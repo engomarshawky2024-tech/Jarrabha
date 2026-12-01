@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 
 {% block content %}
-<div class="d-flex justify-between align-center mb-6 reveal">
+<div class="d-flex justify-between align-center mb-6 reveal courses-admin-header ">
     <div class="d-flex align-center gap-3">
         <div style="width: 48px; height: 48px; background: rgba(16, 185, 129, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--accent);">
             <i class="fas fa-book-open" style="font-size: 1.5rem;"></i>
@@ -14,7 +14,7 @@
     <a href="{{ url_for('admin.dashboard') }}" class="btn btn-outline btn-sm"><i class="fas fa-arrow-left"></i> Command Center</a>
 </div>
 
-<div class="dashboard-grid" style="grid-template-columns: 1.8fr 1.2fr; gap: var(--space-md);">
+<div class="dashboard-grid courses-admin-grid" style="grid-template-columns: 1.8fr 1.2fr; gap: var(--space-md);">
     <!-- Course List -->
     <div class="glass-panel reveal" style="padding: 0; overflow: hidden;">
         <div class="p-md" style="border-bottom: 1px solid var(--glass-border);">
