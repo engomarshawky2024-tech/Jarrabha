@@ -46,3 +46,13 @@ def get_ai_config():
         'welcome_message': config_dict.get('ai_welcome_message', 'Greetings. I am the Jarrabha Orbital Assistant. How can I guide your mission today?'),
         'system_instruction': config_dict.get('ai_system_instruction', 'You are the Jarrabha AI assistant. You help users navigate the freelance platform. Be professional, concise, and helpful.')
     })
+
+@main_bp.route('/sitemap.xml')
+def sitemap():
+    from flask import send_from_directory
+    import os
+    return send_from_directory(
+        os.path.dirname(os.path.dirname(os.path.dirname(__file__))),
+        'sitemap.xml',
+        mimetype='application/xml'
+    )
